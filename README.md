@@ -118,7 +118,7 @@ flowchart LR
 - **Khu vực Chưa xếp ngày (Backlog):** Lọc task chưa có Ngày làm và chưa Hoàn thành; sắp xếp theo Deadline gần nhất lên đầu.
 - **Bảng/Lịch theo ngày:** Người dùng kéo thả Task cha (bài cá nhân) hoặc Subtask (bài nhóm) vào ngày dự kiến làm, và có thể chuyển sang ngày khác khi điều chỉnh kế hoạch.
 
-## 6. Xử lý ngoại lệ và ràng buộc.
+## 6. Xử lý ngoại lệ và ràng buộc
 
 - **AI không chắc chắn Task cha hoặc thiếu hạn chót:** Vẫn tạo task độc lập (để trống Task cha) và gắn nhãn **Cần kiểm tra** vào Ghi chú / Cảnh báo để người dùng rà soát, tránh bỏ sót dữ liệu.
 - **Nội dung dán vào không chứa đầu việc:** Không tạo task rác; chuyển trạng thái sang **Đã xử lý** và ghi log `Không tìm thấy công việc`.
